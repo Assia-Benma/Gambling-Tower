@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd94dd24ce1c6c14c920b92bde7b8f56, type: 3}
+  m_Name: CasinoConfig
+  m_EditorClassIdentifier: Assembly-CSharp::CasinoConfig
+  games:
+  - {fileID: 11400000, guid: 6a70c719f401cab47a4cb8aef33c4893, type: 2}
+  - {fileID: 11400000, guid: e83c1dd76a688cd449359a688ebc1077, type: 2}
+  - {fileID: 11400000, guid: 03f9d068c3d13834b9b91057dbf4ff1c, type: 2}
+  - {fileID: 11400000, guid: d78ec8fd882428944b53e60afc997b53, type: 2}
+  - {fileID: 11400000, guid: a5dc43faee162474f85d3daa28154c87, type: 2}
+  - {fileID: 11400000, guid: 0f3dca945161455488dfae7f3d1844bc, type: 2}
+  texts:
+    start: Commencer
+    resume: Reprendre
+    retry: Rejouer
+    next: Jeu suivant
+    menu: Menu
+    rules: "R\xE8gles"
+    continueAction: Continuer
+    drawCards: Tirer les cartes
+    exchange: "\xC9changer et comparer"
+    pass: Passer
+    player: Vous
+    opponent: "Croupi\xE8re"
+    remainingAttempts: Essais restants
+    pairs: Paires
+    won: "Gagn\xE9 !"
+    lost: Perdu.
+    tied: "\xC9galit\xE9."
+    chooseCard: Choisissez une carte.
+    choosePair: Retrouvez les paires.
+    match: "Une paire trouv\xE9e !"
+    mismatch: "Cartes diff\xE9rentes. M\xE9morisez-les, puis continuez."
+    pokerInstruction: "S\xE9lectionnez les cartes \xE0 \xE9changer, puis comparez les mains."
+    drawInstruction: Tirez une carte chacun. La plus forte remporte le pli.
+    presidentInstruction: Posez une carte plus forte ou passez.
+    opponentPassed: "La croupi\xE8re passe. Vous avez la main."
+    invalidMove: "Ce coup n'est pas autoris\xE9."
+    rouletteInstruction: Choisissez votre pari.
+    rouletteResult: "Num\xE9ro sorti"
+    even: Pair
+    odd: Impair
+    zero: "Z\xE9ro"
+    hiddenCard: '?'
+    selected: "S\xE9lectionn\xE9e"
+    configurationError: "Configuration \xE0 corriger"
+    pokerHands:
+    - Carte haute
+    - Paire
+    - Deux paires
+    - Brelan
+    - Quinte
+    - Couleur
+    - Full
+    - "Carr\xE9"
+    - Quinte flush
