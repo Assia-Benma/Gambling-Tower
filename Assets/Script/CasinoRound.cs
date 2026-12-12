@@ -203,6 +203,13 @@ public class CasinoRound
         if (player.Count == 0 || opponent.Count == 0) result = Compare(playerScore, opponentScore);
     }
 
+    public void ConcedeTrick()
+    {
+        if (definition.game != CasinoGame.President || Finished) return;
+        tableCard = -1;
+        message = text.opponentPassed;
+    }
+
     public bool CanPlayPresident(int card) => tableCard < 0 || PresidentStrength(card) > PresidentStrength(tableCard);
 
     void OpponentPresidentTurn(bool leads)

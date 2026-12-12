@@ -18,7 +18,7 @@ MonoBehaviour:
   drawWeight: 1
   rules: "pr\xEAt \xE0 tout retenir :3"
   settings:
-    memoryPairs: 4
+    memoryPairs: 3
     memoryAttempts: 12
     rouletteNumbers: 37
     handSize: 8

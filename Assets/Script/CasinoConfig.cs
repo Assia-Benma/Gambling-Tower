@@ -7,6 +7,7 @@ using UnityEngine;
 public class CasinoConfig : ScriptableObject
 {
     public CasinoFloor[] games = new CasinoFloor[0];
+    public TowerSettings story = new TowerSettings();
     public CasinoTexts texts = new CasinoTexts();
 
     public void Validate()
