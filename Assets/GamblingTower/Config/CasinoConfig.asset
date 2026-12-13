@@ -1,0 +1,387 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd94dd24ce1c6c14c920b92bde7b8f56, type: 3}
+  m_Name: CasinoConfig
+  m_EditorClassIdentifier: Assembly-CSharp::CasinoConfig
+  games:
+  - {fileID: 11400000, guid: 6a70c719f401cab47a4cb8aef33c4893, type: 2}
+  - {fileID: 11400000, guid: e83c1dd76a688cd449359a688ebc1077, type: 2}
+  - {fileID: 11400000, guid: 03f9d068c3d13834b9b91057dbf4ff1c, type: 2}
+  - {fileID: 11400000, guid: d78ec8fd882428944b53e60afc997b53, type: 2}
+  - {fileID: 11400000, guid: a5dc43faee162474f85d3daa28154c87, type: 2}
+  - {fileID: 11400000, guid: 0f3dca945161455488dfae7f3d1844bc, type: 2}
+  - {fileID: 11400000, guid: 348460282ec54218ba7fe545123ef1e5, type: 2}
+  - {fileID: 11400000, guid: 096f8006548c4b7eb760aa0b72abc643, type: 2}
+  - {fileID: 11400000, guid: 1412efe9efd44b17baf22634003d4809, type: 2}
+  - {fileID: 11400000, guid: 4ce727502e884b13b4015342e94b0b49, type: 2}
+  - {fileID: 11400000, guid: f5e3aeafd8654afc838651c509e1fe60, type: 2}
+  story:
+    initialCash: 500
+    credit: 100
+    retryBonus: 5
+    perfectAnger: 5
+    lossAnger: 4
+    shake: 0.65
+    headline: "Un onzi\xE8me \xE9tage ? La direction d\xE9ment."
+    article: "Une tour de dix \xE9tages a surgi cette nuit. Un prix inestimable attend qui saura d\xE9passer la croupi\xE8re. Un t\xE9moin jure avoir vu un onzi\xE8me \xE9tage apr\xE8s une col\xE8re de la maison. Avec 500 $ en poche, \xE0 toi de v\xE9rifier."
+    ending: "Elle a tout mis\xE9. Les murs, la caisse, m\xEAme le plafond. Dans le silence, quelque chose brille \xE0 tes pieds."
+    expressions: {fileID: 0}
+    portrait: {fileID: 0}
+    player: {fileID: 0}
+    scenery: {fileID: 0}
+    table: {fileID: 0}
+    mysteryFloor: 8
+    mysteryBalance: 360
+    faces:
+    - Neutre
+    - Sourire
+    - Provocation
+    - "Col\xE8re"
+    - Tristesse
+    faceHints:
+    - "Je garde mon s\xE9rieux."
+    - Un petit sourire en coin.
+    - Alors, on perd son calme ?
+    - "Moi aussi, je peux m\u2019\xE9nerver !"
+    - "Une petite larme pour la route\u2026"
+    power: 0200000004000000090000000700000003000000i
+    reactions:
+    - "J\u2019ai HORREUR de ce genre de truc !"
+    - "Tu te crois marrant \xE0 faire \xE7a ???"
+    - "C\u2019est pas comme \xE7a que tu vas gagner, moi je te le dis ! Grrr\u2026"
+    - "Mais arr\xEAte \xE0 la fin ! \xC7a en devient ridicule !!!"
+    - "Si tu refais \xE7a, je vais te TUER !!!"
+    introduction:
+    - "Bienvenue \xE0 la Gambling Tower ! Dix \xE9tages, dix d\xE9fis. Et tout en haut, la richesse et la gloire !"
+    - "Je suis ta croupi\xE8re. Je t\u2019accompagnerai \xE0 chaque table. Oui, m\xEAme si tu prends l\u2019ascenseur avant moi."
+    - "Ici, on peut tout miser. En revanche, je tiens \xE0 ce qu\u2019on me t\xE9moigne un TR\xC8S grand respect. Ce petit sourire, l\xE0\u2026"
+    - "Premi\xE8re visite ? On commence en douceur. Un petit Memory, \xE7a te dit ?"
+    departures:
+    - "Bravo ! Je t\u2019invite \xE0 rejoindre l\u2019ascenseur. On se retrouve en haut :P"
+    - "\xC0 ce que je vois, nous avons un petit chanceux ! Allez, prochain \xE9tage !"
+    - Tu connais la chanson ! Monte.
+    - "Monte. Je connais un raccourci, on se retrouve l\xE0-haut."
+    - "Je n\u2019avais jamais vu un joueur pareil. Tu connais la direction\u2026"
+    - "Pr\xE9pare-toi \xE0 ce que je te r\xE9serve en haut."
+    - "Je viens de jeter la cl\xE9. POURQUOI cette porte s\u2019ouvre encore ?"
+    - "Qui a donn\xE9 l\u2019ordre \xE0 l\u2019ascenseur de monter tout seul ?"
+    - "Dernier arr\xEAt. Apr\xE8s \xE7a, il n\u2019y a RIEN."
+    - "JE T\u2019AI DIT QU\u2019IL N\u2019Y AVAIT QUE DIX \xC9TAGES !"
+    diceTarget: 11
+    sprintSeconds: 3.5
+    sprintGoal: 6
+    symbols: 5
+    route: 1|2,3,4,5,6,7|8,9|10|11
+    shuffle: 1
+    tutorialHint: 1
+    seed: 0
+    stakeVariation: 12
+    diceVariation: 0
+    maxBias: 35
+    freeSpins: 1
+    strikes: 2
+    rageBonus: 1
+    upperHeight: 451
+    liftLine: "Monte. Je connais un raccourci, on se retrouve l\xE0-haut."
+    paperName: La Gazette de la Tour
+    startLabel: Nouvelle partie
+    resumeLabel: "Continuer l\u2019ascension"
+    exitLabel: Quitter
+    horseNames:
+    - Rubis
+    - Pistache
+    - Nuage
+    reelLabels:
+    - 7
+    - BAR
+    - $
+    - A
+    - K
+    - 11
+    matched: "Une paire. Tu as de la m\xE9moire.|Tu les as reconnues \xE0 la tranche ?|J\u2019aurais d\xFB les m\xE9langer davantage."
+    missed: "Garde leurs places en t\xEAte.|L\xE0, je les reprends.|Deux \xE9trang\xE8res. On les retourne ?"
+    ahead: "Tu es devant. Pour l\u2019instant.|Encore un pli comme \xE7a et je d\xE9m\xE9nage.|Tu commences \xE0 m\u2019inqui\xE9ter."
+    behind: "Je reprends la main.|Tu regardes le score ? Moi, oui.|Il me pla\xEEt bien, ce pli."
+    reroll: "Le frein avance d\u2019un ou deux crans. Choisis un rouleau.|Un seul levier. Il avancera d\u2019un ou deux signes."
+    invalidClause: Relis la clause avant de signer !|Non. Je raye ta signature.|Un verrou de plus et je perds le nord.
+    draw: "\xC9galit\xE9. Reprends ta mise.|Personne ne gagne. On recommence ?"
+    dealerName: "La croupi\xE8re"
+    lettersPerSecond: 52
+    chatterDelay: 7
+    actions:
+    - Passer
+    - "R\xE8gles"
+    - Miser
+    - Menu
+    voices:
+    - rule: "Un jeu tout simple, hihi\u2026 Tu as {essais} essais pour retrouver {paires} paires. Retourne deux cartes. Si elles sont identiques, c\u2019est bingo !"
+      turn: "Bah alors, on a la m\xE9moire courte ???|Euuuuh\u2026 elle \xE9tait o\xF9, d\xE9j\xE0, celle-l\xE0 ?|T\u2019as une vision \xE0 rayons X ou quoi ?"
+      idle: "Yaaaaawn\u2026|T\u2019en as encore pour longtemps ? \xC7a commence \xE0 durer, l\xE0\u2026"
+      angry: "Grrr, tu les changes de place ou quoi ???|J\u2019aurais d\xFB mieux les m\xE9langer, c\u2019est pas juste !"
+      retry: "Je bats le paquet. On reprend \xE0 z\xE9ro ?|Je te rends la table. Cette fois, regarde les coins."
+    - rule: "Un vrai tour de passe-passe ! Tu pioches chez moi, je pioche chez toi. On d\xE9gage les paires et on \xE9vite la dame. Vide ta main avant moi et je perds !"
+      turn: "Alooooors, quelle carte tu vas choisir ?|Hmmmm\u2026 laquelle vais-je prendre ?"
+      idle: "Mode poker face activ\xE9.|Je ne cligne jamais des yeux. J\u2019observe tous tes faits et gestes."
+      angry: "H\xE9, pas de triche ! N\u2019essaie pas de regarder mes cartes !"
+      retry: La dame te suit partout.|Je la remets dans le paquet. Promis.
+    - rule: "Mise sur pair ou impair. Le z\xE9ro est \xE0 part. Joue-le seul et s\u2019il sort, tu gagnes trois fois ta mise. La chance de malade qu\u2019il faut pour l\u2019avoir !"
+      turn: "Et si on misait sur l\u2019impossible ?|Allez, petite bille, sois \xE0 ma merci\u2026"
+      idle: "Pair ou impair, en vrai, quelle importance ?|Je me sens chanceuse aujourd\u2019hui !"
+      angry: "Qui a construit cette roue ? Elle est vraiment mal fichue\u2026"
+      retry: "Je remonte le ressort.|M\xEAme place, m\xEAme roue ?"
+    - rule: "La loi du plus fort ! Cinq cartes chacun. Choisis celles \xE0 changer, puis valide. Une paire bat une carte haute, deux paires battent une paire\u2026 BON, ON JOUE OU PAS ?"
+      turn: "Tu bluffes ou pas\u2026|\xC0 ton avis, je bluffe ? Hihi."
+      idle: "Mon expression est imp\xE9n\xE9trable !|Rien ne t\u2019oblige \xE0 changer de carte."
+      angry: "Tu changes encore d\u2019avis ?!"
+      retry: "Une derni\xE8re donne ?|Je coupe, tu me surveilles."
+    - rule: "C\u2019est la guerre ! On retourne une carte chacun. La plus forte l\u2019emporte. \xC0 \xE9galit\xE9, c\u2019est bataille ! Une carte cach\xE9e puis on recommence. Ramasse plus de cartes que moi."
+      turn: Qui va gagner ?|Un pli peut tout bouleverser.
+      idle: "Les as n\u2019ont pas la meilleure r\xE9putation ici\u2026"
+      angry: "J\u2019esp\xE8re que tu ne perdras pas de pr\xE9cieux soldats !"
+      retry: "On rejoue la bataille ?|Je compte les points moi-m\xEAme."
+    - rule: "Pose plus haut que moi ou passe. Attention, le 2 bat l\u2019as ! Quand je passe, tu ouvres le pli. Vide ta main avant moi."
+      turn: "Le 2 fait la loi ici !|Fais attention au moment o\xF9 tu joues ton 2\u2026"
+      idle: "Si tu n\u2019as pas plus fort, passe ton tour, hihi."
+      angry: "C\u2019est moi qui pr\xE9side cette table !"
+      retry: "Deuxi\xE8me tour de scrutin.|Je redistribue les si\xE8ges."
+    - rule: "Ici, c\u2019est le d\xE9 qui d\xE9cide ! Lance autant de fois que tu veux. \xC0 {cible}, tu gagnes. Au-del\xE0, c\u2019est mort ! Bloque au-dessus de mon score pour gagner. \xC0 \xE9galit\xE9, je rembourse."
+      turn: "Bloquer ou pas bloquer, telle est la question\u2026|On se rapproche du plafond\u2026"
+      idle: "Alors, on a peur de d\xE9passer le plafond ?|Que les d\xE9s soient de mon c\xF4t\xE9 !"
+      angry: "Bon, c\u2019est quand que tu vas bloquer \xE0 la fin ?"
+      retry: "On d\xE9place le plafond ?|Je ramasse le d\xE9."
+    - rule: "Un classique ! Parie sur le cheval qui franchira la ligne en premier. C\u2019est simple, mais ils sont un peu fous, les chevaux de cet \xE9tage !"
+      turn: Ils sont partis !
+      idle: "Lequel a mang\xE9 mon chapeau ?|Le rouge, c\u2019est mon pr\xE9f\xE9r\xE9."
+      angry: Au galop, bande de feignants !
+      retry: Nouvelle course. Je change les dossards.
+    - rule: "On encha\xEEne ! Suis la bille, puis trouve le bon nombre, puis le bon symbole. Lis la consigne \xE0 chaque fois. Le premier \xE0 {but} points remporte la table."
+      turn: Plus vite !|On change de jeu !
+      idle: Prends ton temps. Enfin, pas trop.
+      angry: "Qui a m\xE9lang\xE9 mes consignes ?"
+      retry: "Je rem\xE9lange tout. Pr\xEAt ?"
+    - rule: "Bloque mes trois rouleaux. Une paire suffit. Sans paire, tu peux relancer un rouleau {relances} fois. Il avance d\u2019un ou deux signes dans l\u2019ordre indiqu\xE9."
+      turn: "Le premier cran est pris.|Un bruit de ressort\u2026|Ce levier coince.|Choisis le suivant."
+      idle: "On a install\xE9 cette machine autour de la tour.|Le BAR, c\u2019\xE9tait mon ancien bureau.|Je n\u2019ai plus la cl\xE9 du frein."
+      angry: "Tu ne touches qu\u2019\xE0 un rouleau !|Ce fichu cliquet !|Je vais vendre la machine."
+      retry: "Je r\xE9arme les trois freins.|Une autre pi\xE8ce, vite."
+    - rule: "Une bo\xEEte myst\xE8re, {but} verrous. Choisis le nombre qui respecte ma consigne. Apr\xE8s {fautes} erreurs, la bo\xEEte se referme !"
+      turn: "Tu entends le plafond ?|Il en reste un morceau.|Je retire la clause pr\xE9c\xE9dente.|Lis les petits caract\xE8res."
+      idle: "Cette tour n\u2019a jamais eu de toit.|La signature en bas est la mienne.|Je sens un courant d\u2019air."
+      angry: "Mes murs !|Ne touche pas au dernier verrou !|Je n\u2019ai jamais sign\xE9 \xE7a !"
+      retry: "Il me reste un exemplaire carbone.|Je r\xE9\xE9cris le contrat."
+    stages:
+    - title: "M\xE9moire"
+      welcome: Bienvenue. Une paire pour commencer ?
+      defeat: "Respire. Tu les as d\xE9j\xE0 vues."
+      victory: "Hmf\u2026 Mouais, juste la chance du d\xE9butant."
+      chance: 0
+      angerFloor: 0
+      breakdown: 6
+      stake: 25
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+    - title: Pouilleux
+      welcome: "Nouvel \xE9tage, nouvelle croupi\xE8re. \xC9videmment."
+      defeat: La dame te va si bien.
+      victory: Tu me laisses avec elle ?
+      chance: 14
+      angerFloor: 8
+      breakdown: 14
+      stake: 35
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+    - title: Roulette
+      welcome: La roue ne ment jamais.
+      defeat: On relance ?
+      victory: "Qui a huil\xE9 cette roue ?"
+      chance: 15
+      angerFloor: 16
+      breakdown: 22
+      stake: 50
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+    - title: "Poker ferm\xE9"
+      welcome: "Surtout, garde ton s\xE9rieux."
+      defeat: "Tu as jet\xE9 la bonne carte."
+      victory: Une manche de plus. Sans les manches.
+      chance: 20
+      angerFloor: 24
+      breakdown: 30
+      stake: 65
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+    - title: Bataille
+      welcome: "Pas de strat\xE9gie. Rien que du talent."
+      defeat: Je garde le paquet.
+      victory: "C\u2019est toi qui as m\xE9lang\xE9 ?"
+      chance: 16
+      angerFloor: 33
+      breakdown: 45
+      stake: 80
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+    - title: "Pr\xE9sident"
+      welcome: "Je pr\xE9side. Tu ob\xE9is."
+      defeat: "La s\xE9ance est lev\xE9e."
+      victory: "Destitu\xE9e ? PAR TOI ?"
+      chance: 12
+      angerFloor: 42
+      breakdown: 48
+      stake: 95
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+    - title: Onze sec
+      welcome: "J\u2019ai perdu les cartes. J\u2019ai trouv\xE9 un d\xE9."
+      defeat: "Le plafond, c\u2019est le plafond."
+      victory: "Un d\xE9 \xE0 six faces. Six tra\xEEtres."
+      chance: 15
+      angerFloor: 51
+      breakdown: 58
+      stake: 110
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+    - title: Course de chevaux
+      welcome: Les paris sont ouverts !
+      defeat: "Mon favori ! Enfin, je crois\u2026"
+      victory: "Il a coup\xE9 par le bar !"
+      chance: 12
+      angerFloor: 63
+      breakdown: 70
+      stake: 125
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+    - title: Folie minute
+      welcome: "Je n\u2019ai plus le temps pour une seule r\xE8gle."
+      defeat: Tu as perdu le fil !
+      victory: Tu suis encore ?!
+      chance: 12
+      angerFloor: 74
+      breakdown: 80
+      stake: 140
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+    - title: Jackpot en panne
+      welcome: "J\u2019ai d\xE9branch\xE9 le frein. Essaie toujours."
+      defeat: "M\xEAme cass\xE9e elle marche !"
+      victory: "Deux pareils\u2026 M\xEAme le frein me l\xE2che !"
+      chance: 10
+      angerFloor: 85
+      breakdown: 85
+      stake: 155
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+    - title: "Bo\xEEte myst\xE8re"
+      welcome: "Cette bo\xEEte \xE9tait sous le plafond. Qui a \xE9crit mon nom dessus ?"
+      defeat: Il reste un morceau de toit ?
+      victory: PRENDS TOUT !
+      chance: 0
+      angerFloor: 100
+      breakdown: 100
+      stake: 170
+      backdrop: {fileID: 0}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+  rewards:
+  - id: 1bea16222d510bd49b8af2ac86bbaec7
+    art: {fileID: 2800000, guid: 1bea16222d510bd49b8af2ac86bbaec7, type: 3}
+    french: Rabbit
+    english: Rabbit
+    descriptionFr: un lapin un peu freaky
+    descriptionEn: a freeky rabbit
+    weight: 1
+  - id: 1ff85e3d00f33ad42bdf56e064dfab36
+    art: {fileID: 2800000, guid: 1ff85e3d00f33ad42bdf56e064dfab36, type: 3}
+    french: Mikuberry
+    english: Mikuberry
+    descriptionFr: miku frez :o
+    descriptionEn: miku :o
+    weight: 1
+  - id: 3156744508c014b46aead0d8636f8eb7
+    art: {fileID: 2800000, guid: 3156744508c014b46aead0d8636f8eb7, type: 3}
+    french: Masque de ???
+    english: ??? Mask
+    descriptionFr: Un masque ?
+    descriptionEn: A mask ?
+    weight: 1
+  - id: 6c007ab1c6a5a624daf1730d3d55140d
+    art: {fileID: 2800000, guid: 6c007ab1c6a5a624daf1730d3d55140d, type: 3}
+    french: Ace Attorney DS
+    english: Ace Attorney DS
+    descriptionFr: "cartouche de ds t\u2019ayant fil\xE9 pas mal de traumatisme (resetti)"
+    descriptionEn: hey did you see that there is a new ace attorney announced?
+    weight: 1
+  - id: a70c804ffef0b404d83eaa43ac8af6d6
+    art: {fileID: 2800000, guid: a70c804ffef0b404d83eaa43ac8af6d6, type: 3}
+    french: Poiveron
+    english: Poiveron
+    descriptionFr: un beau poivron shiny (crunch)
+    descriptionEn: un beau poivron shiny (crunch)
+    weight: 1
+  - id: b30db491368f48db81aa91bcb71dc048
+    art: {fileID: 2800000, guid: b30db491368f48db81aa91bcb71dc048, type: 3}
+    french: "Cl\xE9"
+    english: Key
+    descriptionFr: 
+    descriptionEn: 
+    weight: 3
+  - id: de10cb8769a29d04b87c2aca9fe88961
+    art: {fileID: 2800000, guid: de10cb8769a29d04b87c2aca9fe88961, type: 3}
+    french: Couronne
+    english: Crown
+    descriptionFr: 
+    descriptionEn: 
+    weight: 1
+  texts:
+    start: Commencer
+    resume: Reprendre
+    retry: Rejouer
+    next: Jeu suivant
+    menu: Menu
+    rules: "R\xE8gles"
+    dialogueAction: Parler
+    continueAction: Continuer
+    drawCards: Tirer les cartes
+    exchange: "\xC9changer et comparer"
+    pass: Passer
+    player: Vous
+    opponent: "Croupi\xE8re"
+    remainingAttempts: Essais restants
+    pairs: Paires
+    won: "Gagn\xE9 !"
+    lost: Perdu.
+    tied: "\xC9galit\xE9."
+    chooseCard: Choisissez une carte.
+    choosePair: Retrouvez les paires.
+    match: "Une paire trouv\xE9e !"
+    mismatch: "Cartes diff\xE9rentes. M\xE9morisez-les, puis continuez."
+    pokerInstruction: "S\xE9lectionnez les cartes \xE0 \xE9changer, puis comparez les mains."
+    drawInstruction: Tirez une carte chacun. La plus forte remporte le pli.
+    presidentInstruction: Posez une carte plus forte ou passez.
+    opponentPassed: "La croupi\xE8re passe. Vous avez la main."
+    invalidMove: "Ce coup n'est pas autoris\xE9."
+    rouletteInstruction: Choisissez votre pari.
+    rouletteResult: "Num\xE9ro sorti"
+    even: Pair
+    odd: Impair
+    zero: "Z\xE9ro"
+    hiddenCard: '?'
+    selected: "S\xE9lectionn\xE9e"
+    configurationError: "Configuration \xE0 corriger"
+    pokerHands:
+    - Carte haute
+    - Paire
+    - Deux paires
+    - Brelan
+    - Quinte
+    - Couleur
+    - Full
+    - "Carr\xE9"
+    - Quinte flush

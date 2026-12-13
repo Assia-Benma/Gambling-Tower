@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gambling Tower</title>
+<style>
+body{margin:0;background:#100e16;display:grid;place-items:center;height:100dvh;color:#ffefcf}
+canvas{width:min(100vw,177.77778dvh);aspect-ratio:16/9;outline:none}
+progress,output{pointer-events:none;position:absolute;width:min(60vw,320px);accent-color:#ffc660;text-align:center}
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="0" aria-label="Gambling Tower"></canvas>
+<progress max="1"></progress>
+<output></output>
+<script src="Build/{{{ LOADER_FILENAME }}}"></script>
+<script>
+const game=document.querySelector("canvas"), bar=document.querySelector("progress");
+createUnityInstance(game,{
+#if PROGRESSIVE_ASSET_LOADING
+primaryDataUrls: {{{ JSON.stringify(PRIMARY_DATA_FILES) }}},
+secondaryDataUrls: {{{ JSON.stringify(SECONDARY_DATA_FILES) }}},
+#else
+dataUrl:"Build/{{{ DATA_FILENAME }}}",
+#endif
+frameworkUrl:"Build/{{{ FRAMEWORK_FILENAME }}}",
+codeUrl:"Build/{{{ CODE_FILENAME }}}",
+streamingAssetsUrl:"StreamingAssets",
+companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}}
+},value=>bar.value=value).then(()=>game.focus()).catch(error=>document.querySelector("output").textContent=String(error)).finally(()=>bar.remove());
+</script>
+</body>
+</html>

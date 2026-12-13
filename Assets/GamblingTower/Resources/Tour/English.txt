@@ -1,0 +1,453 @@
+Un jeu tout simple, hihi… Tu as {essais} essais pour retrouver {paires} paires. Retourne deux cartes. Si elles sont identiques, c’est bingo !	Easy, right? Hehe. You have {essais} tries to find {paires} pairs. Flip two cards. If they match, bingo!
+Bah alors, on a la mémoire courte ???	Short memory, huh?
+Euuuuh… elle était où, déjà, celle-là ?	Uhhh… where was that one again?
+T’as une vision à rayons X ou quoi ?	What, do you have X-ray vision?
+Yaaaaawn…	Yaaaaawn…
+T’en as encore pour longtemps ? Ça commence à durer, là…	Are you going to be long? I’ve got a tower to run.
+Grrr, tu les changes de place ou quoi ???	Grrr, are you moving them around?!
+J’aurais dû mieux les mélanger, c’est pas juste !	I should’ve shuffled better. This isn’t fair!
+Je bats le paquet. On reprend à zéro ?	I’ll shuffle. Start over?
+Je te rends la table. Cette fois, regarde les coins.	Your table. Watch the corners this time.
+Un vrai tour de passe-passe ! Tu pioches chez moi, je pioche chez toi. On dégage les paires et on évite la dame. Vide ta main avant moi et je perds !	A little sleight of hand! Draw from my hand, then I draw from yours. Discard pairs and dodge the queen. Empty your hand first and I lose!
+Alooooors, quelle carte tu vas choisir ?	Soooo, which card will you pick?
+Hmmmm… laquelle vais-je prendre ?	Hmmm… which one do I want?
+Mode poker face activé.	Poker face activated.
+Je ne cligne jamais des yeux. J’observe tous tes faits et gestes.	I never blink. I see everything you do.
+Hé, pas de triche ! N’essaie pas de regarder mes cartes !	Hey, no cheating! Stop peeking at my cards!
+La dame te suit partout.	That queen follows you everywhere.
+Je la remets dans le paquet. Promis.	I’ll put her back in the deck. Promise.
+Mise sur pair ou impair. Le zéro est à part. Joue-le seul et s’il sort, tu gagnes trois fois ta mise. La chance de malade qu’il faut pour l’avoir !	Bet on even or odd. Zero is special. Bet on it alone and if it lands, you win three times your bet. Imagine the luck!
+Et si on misait sur l’impossible ?	How about betting on the impossible?
+Allez, petite bille, sois à ma merci…	Come on, little ball, do my bidding…
+Pair ou impair, en vrai, quelle importance ?	Even, odd, does it really matter?
+Je me sens chanceuse aujourd’hui !	I feel lucky today!
+Qui a construit cette roue ? Elle est vraiment mal fichue…	Who built this wheel? It’s all crooked…
+Je remonte le ressort.	I’ll wind it back up.
+Même place, même roue ?	Same seat, same wheel?
+La loi du plus fort ! Cinq cartes chacun. Choisis celles à changer, puis valide. Une paire bat une carte haute, deux paires battent une paire… BON, ON JOUE OU PAS ?	Best hand wins! Five cards each. Pick the cards to swap, then confirm. A pair beats high card, two pairs beat one pair… ARE WE PLAYING OR WHAT?
+Tu bluffes ou pas…	Are you bluffing…
+À ton avis, je bluffe ? Hihi.	Think I’m bluffing? Hehe.
+Mon expression est impénétrable !	You’ll never read my face!
+Rien ne t’oblige à changer de carte.	You can keep all five if you want.
+Tu changes encore d’avis ?!	Changing your mind AGAIN?!
+Une dernière donne ?	One last hand?
+Je coupe, tu me surveilles.	I’ll cut the deck. You watch.
+C’est la guerre ! On retourne une carte chacun. La plus forte l’emporte. À égalité, c’est bataille ! Une carte cachée puis on recommence. Ramasse plus de cartes que moi.	This means war! Flip one card each. High card wins. A tie means war! Put one card face down, then flip again. Collect more cards than me.
+Qui va gagner ?	Who’s going to win?
+Un pli peut tout bouleverser.	One trick can change everything.
+Les as n’ont pas la meilleure réputation ici…	Aces have a bad reputation here…
+J’espère que tu ne perdras pas de précieux soldats !	I hope you don’t lose any precious soldiers!
+On rejoue la bataille ?	Another battle?
+Je compte les points moi-même.	I’ll keep score myself.
+Pose plus haut que moi ou passe. Attention, le 2 bat l’as ! Quand je passe, tu ouvres le pli. Vide ta main avant moi.	Play a higher card or pass. Watch out, a two beats an ace! When I pass, you lead. Empty your hand before I do.
+Le 2 fait la loi ici !	Twos rule here!
+Fais attention au moment où tu joues ton 2…	Pick your moment to play that two…
+Si tu n’as pas plus fort, passe ton tour, hihi.	Can’t beat it? Then pass, hehe.
+C’est moi qui préside cette table !	I’m the president at this table!
+Deuxième tour de scrutin.	Another round of voting.
+Je redistribue les sièges.	I’ll reshuffle the seats.
+Ici, c’est le dé qui décide ! Lance autant de fois que tu veux. À {cible}, tu gagnes. Au-delà, c’est mort ! Bloque au-dessus de mon score pour gagner. À égalité, je rembourse.	The die decides! Roll as often as you like. Hit {cible} to win. Go over and you’re out! Stop above my score to win. A tie gets your bet back.
+Bloquer ou pas bloquer, telle est la question…	To hold or not to hold…
+On se rapproche du plafond…	Getting close to the limit…
+Alors, on a peur de dépasser le plafond ?	Scared of going over?
+Que les dés soient de mon côté !	May the dice be on my side!
+Bon, c’est quand que tu vas bloquer à la fin ?	When are you going to stop rolling?!
+On déplace le plafond ?	Shall we move the limit?
+Je ramasse le dé.	I’ll pick up the die.
+Un classique ! Parie sur le cheval qui franchira la ligne en premier. C’est simple, mais ils sont un peu fous, les chevaux de cet étage !	A classic! Bet on the horse that crosses the finish line first. Simple enough, but the horses on this floor are a bit wild!
+Ils sont partis !	And they’re off!
+Lequel a mangé mon chapeau ?	Which one ate my hat?
+Le rouge, c’est mon préféré.	The red one’s my favourite.
+Au galop, bande de feignants !	Gallop, you lazy lot!
+Nouvelle course. Je change les dossards.	New race. I’ll change the numbers.
+On enchaîne ! Suis la bille, puis trouve le bon nombre, puis le bon symbole. Lis la consigne à chaque fois. Le premier à {but} points remporte la table.	Keep up! Follow the ball, find the right number, then match the symbol. Read each instruction. First to {but} points wins.
+Plus vite !	Faster!
+On change de jeu !	Switch games!
+Prends ton temps. Enfin, pas trop.	Take your time. Well, not too much.
+Qui a mélangé mes consignes ?	Who shuffled my instructions?
+Je remélange tout. Prêt ?	I’ll mix it all up again. Ready?
+Bloque mes trois rouleaux. Une paire suffit. Sans paire, tu peux relancer un rouleau {relances} fois. Il avance d’un ou deux signes dans l’ordre indiqué.	Stop all three reels. A pair wins. No pair? You have {relances} extra spins on a single reel. It moves one or two symbols forward in the order shown.
+Le premier cran est pris.	First notch locked.
+Un bruit de ressort…	Hear that spring?
+Ce levier coince.	This lever sticks.
+Choisis le suivant.	Pick the next one.
+On a installé cette machine autour de la tour.	They built this machine around the tower.
+Le BAR, c’était mon ancien bureau.	The BAR used to be my office.
+Je n’ai plus la clé du frein.	I’ve lost the brake key.
+Tu ne touches qu’à un rouleau !	Only touch ONE reel!
+Ce fichu cliquet !	That blasted cog!
+Je vais vendre la machine.	I’m selling this machine.
+Je réarme les trois freins.	Resetting all three brakes.
+Une autre pièce, vite.	Another coin, quick.
+Une boîte mystère, {but} verrous. Choisis le nombre qui respecte ma consigne. Après {fautes} erreurs, la boîte se referme !	One mystery box, {but} locks. Pick the number that follows my instruction. Make {fautes} mistakes and the box snaps shut!
+Tu entends le plafond ?	Hear the ceiling?
+Il en reste un morceau.	There’s still a piece left.
+Je retire la clause précédente.	I withdraw the previous clause.
+Lis les petits caractères.	Read the fine print.
+Cette tour n’a jamais eu de toit.	This tower never had a roof.
+La signature en bas est la mienne.	That’s my signature at the bottom.
+Je sens un courant d’air.	I can feel a draught.
+Mes murs !	My walls!
+Ne touche pas au dernier verrou !	Don’t touch the last lock!
+Je n’ai jamais signé ça !	I never signed that!
+Il me reste un exemplaire carbone.	I still have a carbon copy.
+Je réécris le contrat.	I’ll rewrite the contract.
+Mémoire	Memory
+Bienvenue. Une paire pour commencer ?	Welcome. A pair to start?
+Respire. Tu les as déjà vues.	Breathe. You’ve seen them before.
+Hmf… Mouais, juste la chance du débutant.	Hmph… Beginner’s luck.
+Pouilleux	Old Maid
+Nouvel étage, nouvelle croupière. Évidemment.	New floor, new dealer. Obviously.
+La dame te va si bien.	That queen looks good on you.
+Tu me laisses avec elle ?	You’re leaving me with HER?
+Roulette	Roulette
+La roue ne ment jamais.	The wheel never lies.
+On relance ?	Another spin?
+Qui a huilé cette roue ?	Who greased this wheel?
+Poker fermé	Five-card draw
+Surtout, garde ton sérieux.	Keep a straight face.
+Tu as jeté la bonne carte.	You threw away the right card.
+Une manche de plus. Sans les manches.	Another hand. No tricks up my sleeve.
+Bataille	War
+Pas de stratégie. Rien que du talent.	No strategy. Pure talent.
+Je garde le paquet.	I’m keeping the deck.
+C’est toi qui as mélangé ?	Did you shuffle these?
+Président	President
+Je préside. Tu obéis.	I preside. You obey.
+La séance est levée.	Meeting adjourned.
+Destituée ? PAR TOI ?	Impeached? BY YOU?
+Onze sec	Eleven or Bust
+J’ai perdu les cartes. J’ai trouvé un dé.	I lost the cards. Found a die.
+Le plafond, c’est le plafond.	A limit is a limit.
+Un dé à six faces. Six traîtres.	Six sides. Six traitors.
+Course de chevaux	Horse racing
+Les paris sont ouverts !	Place your bets!
+Mon favori ! Enfin, je crois…	My favourite! I think…
+Il a coupé par le bar !	It took a shortcut through the bar!
+Folie minute	Minute Madness
+Je n’ai plus le temps pour une seule règle.	No time to stick to one rule!
+Tu as perdu le fil !	Lost the thread, did you?
+Tu suis encore ?!	Still keeping up?!
+Jackpot en panne	Broken Jackpot
+J’ai débranché le frein. Essaie toujours.	I disconnected the brake. Good luck.
+Même cassée elle marche !	It works even when it’s broken!
+Deux pareils… Même le frein me lâche !	A pair… Even the brake’s against me!
+Boîte mystère	Mystery Box
+Cette boîte était sous le plafond. Qui a écrit mon nom dessus ?	This box was under the ceiling. Who wrote my name on it?
+Il reste un morceau de toit ?	Any roof left?
+PRENDS TOUT !	TAKE IT ALL!
+Un onzième étage ? La direction dément.	An eleventh floor? Management denies it.
+Une tour de dix étages a surgi cette nuit. Un prix inestimable attend qui saura dépasser la croupière. Un témoin jure avoir vu un onzième étage après une colère de la maison. Avec 500 $ en poche, à toi de vérifier.	A ten-storey tower appeared overnight. A priceless prize awaits anyone who can beat the dealer. One witness swears an eleventh floor appeared when the house lost its temper. With 500 $ in your pocket, it’s time to find out.
+Elle a tout misé. Les murs, la caisse, même le plafond. Dans le silence, quelque chose brille à tes pieds.	She bet everything. The walls, the till, even the ceiling. In the silence, something glints at your feet.
+Monte. Je connais un raccourci, on se retrouve là-haut.	Going up? I know a shortcut. See you there.
+La Gazette de la Tour	The Tower Gazette
+Nouvelle partie	New game
+Continuer l’ascension	Continue climbing
+Quitter	Quit
+Une paire. Tu as de la mémoire.	A pair. Good memory.
+Tu les as reconnues à la tranche ?	You recognised the edges, didn’t you?
+J’aurais dû les mélanger davantage.	I should’ve shuffled better.
+Garde leurs places en tête.	Remember where they are.
+Là, je les reprends.	I’ll take those back.
+Deux étrangères. On les retourne ?	Two strangers. Flip them over?
+Tu es devant. Pour l’instant.	You’re ahead. For now.
+Encore un pli comme ça et je déménage.	One more trick and I’m moving out.
+Tu commences à m’inquiéter.	You’re starting to worry me.
+Je reprends la main.	I’m back in the lead.
+Tu regardes le score ? Moi, oui.	Checking the score? I am.
+Il me plaît bien, ce pli.	I like this trick.
+Le frein avance d’un ou deux crans. Choisis un rouleau.	The brake skips one or two symbols.
+Un seul levier. Il avancera d’un ou deux signes.	Pick a lever. Just one.
+Relis la clause avant de signer !	Read that clause again before you sign!
+Non. Je raye ta signature.	No. I’m crossing out your signature.
+Un verrou de plus et je perds le nord.	One more lock and I’ll lose my mind.
+Égalité. Reprends ta mise.	A tie. Take your bet back.
+Personne ne gagne. On recommence ?	Shall we try again?
+La croupière	The dealer
+Neutre	Neutral
+Sourire	Smile
+Provocation	Tease
+Colère	Anger
+Tristesse	Sadness
+Je garde mon sérieux.	Keeping a straight face.
+Un petit sourire en coin.	Just a little smirk.
+Alors, on perd son calme ?	Losing your cool?
+Moi aussi, je peux m’énerver !	I can get angry too!
+Une petite larme pour la route…	One last tear for the road…
+J’ai HORREUR de ce genre de truc !	I HATE it when you do that!
+Tu te crois marrant à faire ça ???	Think you’re funny, do you???
+C’est pas comme ça que tu vas gagner, moi je te le dis ! Grrr…	That’s no way to win, you know! Grrr…
+Mais arrête à la fin ! Ça en devient ridicule !!!	Will you STOP IT already?!
+Si tu refais ça, je vais te TUER !!!	Do that again and I’ll KILL YOU!!!
+Rubis	Ruby
+Pistache	Pistachio
+Nuage	Cloud
+Passer	Pass
+Règles	Rules
+Miser	Bet
+Menu	Menu
+Bienvenue à la Gambling Tower ! Dix étages, dix défis. Et tout en haut, la richesse et la gloire !	Welcome to Gambling Tower! Ten floors, ten challenges. And at the top, fame and fortune!
+Je suis ta croupière. Je t’accompagnerai à chaque table. Oui, même si tu prends l’ascenseur avant moi.	I’m your dealer. I’ll be at every table. Yes, even if you get to the lift first.
+Ici, on peut tout miser. En revanche, je tiens à ce qu’on me témoigne un TRÈS grand respect. Ce petit sourire, là…	You can bet everything here. But I expect to be treated with the UTMOST respect. That little smirk of yours…
+Première visite ? On commence en douceur. Un petit Memory, ça te dit ?	First visit? Let’s start easy. Fancy a game of Memory?
+Bravo ! Je t’invite à rejoindre l’ascenseur. On se retrouve en haut :P	Well done! Step into the lift. See you upstairs :P
+À ce que je vois, nous avons un petit chanceux ! Allez, prochain étage !	Looks like someone’s feeling lucky! Next floor!
+Tu connais la chanson ! Monte.	You know the drill. Up you go.
+Je n’avais jamais vu un joueur pareil. Tu connais la direction…	I’ve never met a player like you. You know the way…
+Prépare-toi à ce que je te réserve en haut.	Get ready for what I’ve got waiting upstairs.
+Je viens de jeter la clé. POURQUOI cette porte s’ouvre encore ?	I just threw away the key. WHY does that door still open?
+Qui a donné l’ordre à l’ascenseur de monter tout seul ?	Who told the lift to go up on its own?
+Dernier arrêt. Après ça, il n’y a RIEN.	Last stop. There’s NOTHING after this.
+JE T’AI DIT QU’IL N’Y AVAIT QUE DIX ÉTAGES !	I TOLD YOU THERE WERE ONLY TEN FLOORS!
+prêt à tout retenir :3	Ready to remember everything? :3
+ATTENTION JE SUIS TRES TRES COLERE	WATCH OUT, I AM VERY VERY ANGRY
+Une dame est retirée du paquet. Les paires de même valeur sont défaussées. Piochez une carte chez la croupière, puis elle pioche chez vous. Videz votre main : la dernière dame est le pouilleux.	Remove one queen. Discard matching pairs. Take turns drawing from each other’s hands. Empty your hand first and avoid the last queen.
+Pariez sur Pair, Impair ou Zéro. Les numéros commencent à zéro. Le zéro ne gagne que pour le pari Zéro. Les chances affichées correspondent au nombre de numéros configuré.	Bet on even, odd or zero. Zero only wins a bet on zero.
+Vous et la croupière recevez cinq cartes. Sélectionnez de zéro à cinq cartes à échanger une seule fois. La meilleure combinaison gagne ; les cartes restantes départagent les égalités.	Five cards each. Swap any number of cards once, then compare hands. The best hand wins.
+Manche courte : tirez une carte chacun. La plus forte remporte le pli. En cas d'égalité, une carte cachée puis une nouvelle comparaison, si possible. À la fin du paquet, le plus de cartes remportées gagne.	Flip a card each. High card wins. On a tie, burn a card and flip again. Collect the most cards to win.
+Duel à cartes seules. Posez une carte strictement plus forte ou passez. Le 2 est plus fort que l'As. Après une passe, l'autre joueur ouvre un nouveau pli. Le premier à vider sa main gagne.	Play a higher card or pass. Twos beat aces. After a pass, the other player leads. Empty your hand first to win.
+Commencer	Start
+Reprendre	Resume
+Rejouer	Play again
+Jeu suivant	Next game
+Parler	Talk
+Continuer	Continue
+Tirer les cartes	Draw cards
+Échanger et comparer	Swap and compare
+Vous	You
+Croupière	Dealer
+Essais restants	Attempts left
+Paires	Pairs
+Gagné !	You win!
+Perdu.	You lose.
+Égalité.	Draw.
+Choisissez une carte.	Choose a card.
+Retrouvez les paires.	Find the pairs.
+Une paire trouvée !	A match!
+Cartes différentes. Mémorisez-les, puis continuez.	No match. Remember their positions, then continue.
+Sélectionnez les cartes à échanger, puis comparez les mains.	Select the cards to swap, then compare hands.
+Tirez une carte chacun. La plus forte remporte le pli.	Draw a card each. High card wins the trick.
+Posez une carte plus forte ou passez.	Play a higher card or pass.
+La croupière passe. Vous avez la main.	The dealer passes. Your lead.
+Ce coup n'est pas autorisé.	Invalid move.
+Choisissez votre pari.	Place your bet.
+Numéro sorti	Winning number
+Pair	Even
+Impair	Odd
+Zéro	Zero
+?	?
+Sélectionnée	Selected
+Configuration à corriger	Check your settings
+Carte haute	High card
+Paire	Pair
+Deux paires	Two pair
+Brelan	Three of a kind
+Quinte	Straight
+Couleur	Flush
+Full	Full house
+Carré	Four of a kind
+Quinte flush	Straight flush
+de colère	anger
+Bienvenue	Welcome
+Suite	Continue
+À la table	To the table
+Mise	Bet
+/     Gain net   +	/     Net win   +
+Accepter	Accept
+Étage inconnu	Unknown floor
+MODE LIBRE	FREE PLAY
+ÉTAGE	FLOOR
+Sereine	Calm
+Crispée	Tense
+Furieuse	Furious
+À bout	At the limit
+Essais	Tries
+Toi	You
+• Maison	• House
+• But	• Goal
+Verrous	Locks
+La croupière • Relire la règle	The dealer • Review rules
+Et ils sont partis !	And they’re off!
+Les jeux sont faits…	No more bets…
+Étage	Floor
+Choisir une expression	Choose an expression
+Jeux	Games
+Au hasard	Random
+Plus de plafond !	No ceiling left!
+Traverser le plafond	Break through
+Monter	Go up
+Égalité	Draw
+Perdu	You lose
+Maison	House
+La tour s'effondre.	The tower collapses.
+Solde inconnu	Balance unknown
+Avance de la maison :	House advance:
+Solde	Balance
+Ramasser l'objet	Pick up the item
+Ascenseur	Lift
+Retenter	Try again
+Choisir cette carte	Choose this card
+Retourner	Flip
+Zéro ×3	Zero ×3
+En haut :	Selected:
+à remplacer	to swap
+Toi      /      Maison	You      /      House
+cartes restantes	cards left
+À battre :	To beat:
+Libre	Open
+•    Maison :	•    House:
+Lancer	Roll
+Bloquer	Hold
+Mélanger	Shuffle
+Ordre circulaire	Reel order
+Relances :	Spins left:
+Bloque les trois rouleaux.	Stop all three reels.
+Cheval n°	Horse #
+Mode libre	Free play
+Mode libre · Choisir un jeu	Free play · Choose a game
+Dix étages   •   Une seule sortie	Ten floors   •   One way out
+Tirage pondéré	Weighted draw
+Retour au menu	Back to menu
+Retour	Back
+ÉDITION DU SOIR      •      FAITS DIVERS      •      NUMÉRO  011	EVENING EDITION      •      LOCAL NEWS      •      ISSUE  011
+Entrer	Enter
+Dans l’enveloppe :	In the envelope:
+Pousser la porte	Open the door
+É T A G E    1 1     /     À   C I E L   O U V E R T	F L O O R    1 1     /     O P E N   S K Y
+CAISSE	BALANCE
+/      OBJET AJOUTÉ À LA COLLECTION	/      ITEM ADDED TO COLLECTION
+F3    /    JOURNAL DES TIRAGES    •    aide actuelle	F3    /    DRAW LOG    •    current assist
+Fermer	Close
+Entracte	Intermission
+Animations : réduites	Animations: reduced
+Animations : normales	Animations: normal
+Réécouter la croupière	Hear the dealer again
+Son : coupé	Sound: off
+Son : activé	Sound: on
+Choisir un autre jeu	Choose another game
+Deux dames ! Cette fois, elles ne font pas une paire.	Two queens! This time they don’t make a pair.
+Numéros interdits :	Banned numbers:
+. Là-dessus, tu perds !	. Land on one and you lose!
+En cas de bataille, on brûle DEUX cartes !	Burn TWO cards in a tie!
+Un 2 ou un 4 ? Je DOUBLE la valeur du dé !	Roll a 2 or a 4 and I DOUBLE it!
+Ordre	Order
+Graine	Seed
+•  jet	•  roll
+aide activée	assist active
+pas d’aide	no assist
+rage	anger
+Entrée	Entry
+Caisse détruite	Till destroyed
+• solde	• balance
+• rage	• anger
+Mise débitée	Bet deducted
+Donne de poker	Poker deal
+Ordre des plis	Trick order
+Choisis deux cartes.	Choose two cards.
+Pioche dans ma main.	Draw from my hand.
+Les mises sont ouvertes.	Place your bets.
+Marque les cartes à échanger.	Select cards to swap.
+On retourne ensemble ?	Shall we flip together?
+À toi d'ouvrir.	Your lead.
+Lance le dé ou bloque au-dessus de	Roll or hold above
+Choisis ton cheval.	Choose a horse.
+Arrête un rouleau.	Stop a reel.
+Grimace	Expression
+Seuil atteint.	Threshold reached.
+C’est MOI qui dicte les règles ici. ALORS ARRÊTE DE GRIMACER !	I make the rules here. STOP PULLING FACES!
+Dé sur la tranche	Die on edge
+Dé :	Die:
+/   Maison	/   House
+Photo-finish	Photo finish
+Le cheval n°	Horse #
+passe la ligne !	crosses the line!
+Échange	Swap
+et	and
+Trouve le vide	Find the empty cup
+Trouve la bille	Find the ball
+Bille sous le	Ball under cup
+Réponse :	Answer:
+•  gagné	•  correct
+•  raté	•  missed
+Inertie du dernier rouleau	Last reel momentum
+Deux symboles identiques.	Two matching symbols.
+Trois signes différents.	Three different symbols.
+Relance un rouleau. Il reste	Spin one reel again. You have
+essai(s).	attempt(s) left.
+Verrou ouvert.	Lock opened.
+Clause refusée.	Clause rejected.
+Le toit cède. La caisse aussi.	The roof caves in. So does the till.
+Contrat déchiré.	Contract torn up.
+Vite, le plus grand nombre !	Quick, pick the largest number!
+Retrouve le signe	Find the symbol
+Mélange court	Short shuffle
+Mémorise la bille. Je vais échanger deux gobelets.	Remember the ball. I’ll swap two cups.
+moins	minus
+Je veux moins de	I want less than
+, sans égalité.	, no ties.
+Refuse tout ce qui vaut	Reject anything worth
+ou moins.	or less.
+Tout est interdit sauf	Everything is forbidden except
+Pioche orientée	Biased draw
+Seconde chance à la roue	Second spin
+Roue :	Wheel:
+retenu	kept
+écarté	discarded
+Trois paires ratées	Three missed pairs
+Pli mal rangé	Misplaced trick
+Ordre du pli modifié	Trick order changed
+Présidence distraite	Distracted president
+Numéro interdit :	Banned number:
+Sans faute	Perfect round
+Victoire	Victory
+Défaite	Defeat
+solde	balance
+Prêt ? Place au sprint !	Ready? Speedrun time!
+Vite. Monte !	Quick. Up!
+Encore.	Again.
+Égalité • on redistribue.	Tie • deal again.
+Départage	Tie-break
+bat	beats
+Temps écoulé !	Time’s up!
+Suis la bille !	Follow the ball!
+Deux pareils !	Match two!
+Chasse l’intrus !	Find the odd one out!
+Le plus petit chiffre !	Smallest number!
+À contre-courant !	Going the wrong way!
+Vite !	Quick!
+Relance !	Spin again!
+Bien joué !	Nice!
+Raté !	Miss!
+Objectif	Goal
+Erreurs	Mistakes
+Pioche ici	Draw here
+Tu es devant !	You’re ahead!
+Marge	Room left
+Deux cartes identiques • une paire !	Two matching cards • one pair!
+Écarte les paires. Évite la dame !	Discard pairs. Avoid the queen!
+Garde la paire. Change le 6.	Keep the pair. Swap the six.
+Deux manches pour gagner	First to two wins
+La plus forte ramasse le pli.	High card takes the trick.
+Le 2 bat même l’as. Vide ta main !	Two beats ace. Empty your hand!
+Parie sur le premier à franchir la ligne.	Bet on the first horse across the line.
+Gain net	Net win
+Trait vert • à garder	Green line • worth keeping
+Manche	Hand
+Manche suivante	Next hand
+Caisse vide !	Out of cash!
+Nouvel essai	Try again
+Un nombre pair !	Find the even number!
+Entre les deux !	Pick the middle value!
+Deux chiffres identiques !	Twin digits!
+Qui manque ?	Who’s missing?
+Combinaisons	Hand ranks
+Collection	Collection
+Aucun objet en jeu	No items in the draw
+Nouvel objet !	New item!
+Exemplaires	Copies
+Aucun objet	No items
+Effacer la collection	Reset collection
+Confirmer la suppression ?	Confirm reset?
+Une paire vaut seulement une carte haute !	One pair only counts as high card!
+Vise la deuxième place ! Premier, tu perds deux fois la mise.	Pick second place! First costs twice your bet.
+Arrivée	Finish

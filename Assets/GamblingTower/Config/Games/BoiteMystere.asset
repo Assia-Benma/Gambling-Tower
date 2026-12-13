@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecde954d25136264dbdb1c98bed23655, type: 3}
+  m_Name: BoiteMystere
+  m_EditorClassIdentifier: Assembly-CSharp::CasinoFloor
+  displayName:
+  game: 10
+  available: 1
+  drawWeight: 1
+  rules:
+  settings:
+    memoryPairs: 4
+    memoryAttempts: 12
+    rouletteNumbers: 37
+    handSize: 8
+    opponentPassPercent: 0
+  dialogue: []

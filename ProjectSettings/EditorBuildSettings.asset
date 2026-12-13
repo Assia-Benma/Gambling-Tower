@@ -8,8 +8,5 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Main_menu.unity
     guid: 2200ac59540b2b64e9a7815207713250
-  - enabled: 1
-    path: Assets/Scenes/CasinoTable.unity
-    guid: f45b23233f37b4b4db56062ee964adf7
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
